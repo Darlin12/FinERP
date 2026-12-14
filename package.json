@@ -1,0 +1,1 @@
+{"name":"finerp-prototipo","private":true,"type":"module","scripts":{"test":"node --test Pruebas/*.test.mjs"}}
